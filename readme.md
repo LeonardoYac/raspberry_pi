@@ -163,4 +163,5 @@ Las direcciones más comunes son:
 
 # 👨‍💻 Autor
 
-Proyecto realizado como práctica académica de **Internet de las Cosas (IoT)** utilizando Raspberry Pi.
+Proyecto realizado como práctica académica de **Internet de las Cosas (IoT)** utilizando Raspberry Pi. 
+usac
